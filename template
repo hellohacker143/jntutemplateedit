@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Result Page (Editable)</title>
+
+<style>
+td {
+	font-family: Arial;
+	font-size: 8pt;
+}
+
+table {
+	border-collapse: expression("separate", cellSpacing = "3px");
+}
+
+table, td, th {
+	border: 1px solid black;
+}
+
+p {
+	font-size: 90%;
+	color: GREEN;
+	font-stretch: wider;
+}
+
+p1 {
+	font-size: 70%;
+	color: red;
+	font-weight: bold;
+	font-stretch: wider;
+}
+
+h6 {
+	display: block;
+	font-size: 1.17em;
+	margin-top: 1em;
+	margin-bottom: 1em;
+	margin-left: 0;
+	margin-right: 0;
+	font-weight: bold;
+	color: GREEN;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table td {
+	padding: 7px;
+	border: #d6eaf8 1px solid;
+}
+/* provide some minimal visual accomodation for IE8 and below */
+tr {
+	background: #aed6f1;
+}
+/*  Define the background color for all the ODD background rows  */
+tr:nth-child(odd) {
+	background: #aed6f1;
+}
+/*  Define the background color for all the EVEN background rows  */
+tr:nth-child(even) {
+	background: #d6eaf8;
+}
+</style>
+</head>
+<body oncontextmenu="return false">
+
+  <center>
+    <button id="editBtn" onclick="toggleEdit()">Edit Page</button>
+  </center>
+
+  <h6 align="center">
+    Result of III B.Tech. II Semester (R18) Supplementary 2025 Exams
+  </h6>
+
+  <table width="80%" align="center">
+    <tr>
+      <td><b>HTNO:</b></td>
+      <td><b>21P75A6609</b></td>
+      <td><b>NAME:</b></td>
+      <td><b>SAI CHARAN</b></td>
+    </tr>
+    <tr>
+      <td><b>FATHER NAME:</b></td>
+      <td><b>JAGAN</b></td>
+      <td><b>COLLEGE CODE:</b></td>
+      <td><b>P7</b></td>
+    </tr>
+  </table>
+
+  <div align="center">
+    <table width="80%" cellpadding="3" cellspacing="1" border="2">
+      <tr>
+        <td><b>SUBJECT CODE</b></td>
+        <td><b>SUBJECT NAME</b></td>
+        <td><b>INTERNAL</b></td>
+        <td><b>EXTERNAL</b></td>
+        <td><b>TOTAL</b></td>
+        <td><b>GRADE</b></td>
+        <td><b>CREDITS(C)</b></td>
+      </tr>
+      <tr>
+        <td>156BW</td>
+        <td>MOBILE APPLICATION DEVELOPMENT</td>
+        <td>23</td>
+        <td>70</td>
+        <td>90</td>
+        <td>O</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>156DV</td>
+        <td>INDUSTRIAL MANAGEMENT</td>
+        <td>23</td>
+        <td>70</td>
+        <td>90</td>
+        <td>O</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>156EK</td>
+        <td>ARTIFICIAL INTELLIGENCE</td>
+        <td>23</td>
+        <td>72</td>
+        <td>95</td>
+        <td>O</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>156FB</td>
+        <td>DEVOPS</td>
+        <td>23</td>
+        <td>72</td>
+        <td>95</td>
+        <td>O</td>
+        <td>10</td>
+      </tr>
+    </table>
+  </div>
+
+
+
+
+<br>
+				
+				
+				
+				<center>
+					<h2>
+						<img src="./ss_files/sgpaSSSS.jpg" style="width: 250px; height: 42px;">
+					</h2>
+				</center>
+				
+				<table width="45%" align="center">
+					<tbody><tr>
+						<td style="max-width: 70px;"><b>% of Marks Secured in a
+								Subject / Course (Class Intervals)</b></td>
+						<td style="max-width: 50px;"><b>Letter Grade (UGC Guide
+								Lines)</b></td>
+						<td style="max-width: 25px;"><b>Grade Points(G)</b></td>
+					</tr>
+
+					<tr>
+						<td><b>Greater than or equal to 90 %</b></td>
+						<td><b>O (Outstanding)</b></td>
+						<td><b>10</b></td>
+					</tr>
+					<tr>
+						<td><b>80 and Less than 90 %</b></td>
+						<td><b>A+ (Excellent)</b></td>
+						<td><b>9</b></td>
+					</tr>
+					<tr>
+						<td><b>70 and Less than 80 %</b></td>
+						<td><b>A (Very Good)</b></td>
+						<td><b>8</b></td>
+					</tr>
+					<tr>
+						<td><b>60 and Less than 70 %</b></td>
+						<td><b>B+ (Good)</b></td>
+						<td><b>7</b></td>
+					</tr>
+					<tr>
+						<td><b>50 and Less than 60 %</b></td>
+						<td><b>B (Average)</b></td>
+						<td><b>6</b></td>
+					</tr>
+					<tr>
+						<td><b>40 and Less than 50 %</b></td>
+						<td><b>C (Pass)</b></td>
+						<td><b>5</b></td>
+					</tr>
+					<tr>
+						<td><b>Below 40 %</b></td>
+						<td><b>F (Fail)</b></td>
+						<td><b>0</b></td>
+					</tr>
+					<tr>
+						<td><b>Absent</b></td>
+						<td><b>Ab</b></td>
+						<td><b>0</b></td>
+					</tr>
+				</tbody></table>
+			
+			<p></p>
+			<div align="center">
+				<input type="button" onclick="window.print()" value="Print">
+				<p></p>
+				<p1>
+				<br>
+				<p1>
+				<b>**Note: As per prevailing practice since 2012, if difference
+					of marks after revaluation and first valuation is more than or
+					equal to 15% of maximum external marks then revaluation marks will
+					be retained. If the change is less than 15% or marks secured in
+					revaluation is less than first valuation marks, the first valuation
+					marks shall be retained.</b></p1>
+			</p1></div>
+
+			<!--  	<p><b> This information is provided to the candidate on his/her online request  and is only a prototype list</b></p></div>
+ -->
+			
+
+
+
+
+			
+
+
+
+
+
+		
+	</form>
+
+
+  <div align="center">
+ 
+    <p><b>**Note:</b> Marks are retained as per evaluation rules.</p>
+  </div>
+
+  <script>
+    let editing = false;
+
+    function toggleEdit() {
+      const btn = document.getElementById("editBtn");
+
+      if (!editing) {
+        document.body.contentEditable = "true";
+        btn.innerText = "Save Page";
+        btn.style.background = "green";
+        editing = true;
+        alert("Editing mode enabled — now you can click and change any text!");
+      } else {
+        document.body.contentEditable = "false";
+        btn.innerText = "Edit Page";
+        btn.style.background = "#008CBA";
+        editing = false;
+        alert("Changes saved!");
+      }
+    }
+  </script>
+
+</body>
+</html>
